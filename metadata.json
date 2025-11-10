@@ -1,0 +1,5 @@
+{
+  "name": "RBAC MERN Demo (Frontend)",
+  "description": "A React application demonstrating fine-grained Role-Based Access Control (RBAC) concepts with Admin, Editor, and Viewer roles. This frontend simulates a full MERN stack by mocking API calls and authentication to showcase UI guarding, conditional rendering of components based on permissions, and route protection.",
+  "requestFramePermissions": []
+}
